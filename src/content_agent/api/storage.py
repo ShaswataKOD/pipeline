@@ -26,3 +26,8 @@ class MatchDataStorage:
         MatchDataStorage.save_json("match_data.json", result["match_data"])
         MatchDataStorage.save_json("players.json", result["player_analytics"])
         MatchDataStorage.save_json("events.json", result["events"])
+
+    @staticmethod
+    def save_validation_report(report: dict[str, Any]) -> None:
+        """Save the deterministic validation report."""
+        MatchDataStorage.save_json("validation_report.json", report)
